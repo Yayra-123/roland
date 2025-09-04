@@ -1,0 +1,25 @@
+{% load static %}
+<header>
+        <nav class="flex">
+            <div class="logo_container flex">
+                <img src="{% static "/img/logo.jpg" %}" alt="logo" class="logo">
+                <span class="logo_text">Architectora</span>
+            </div>
+            <div class="links_container flex">
+                <ul class="links flex">
+                    <li><a href="{% url "index:home" %}">Accueil</a></li>
+                    <li><a href="{% url "index:about" %}">A propos</a></li>
+                    <li><a href="{% url "index:projet" %}">Projet</a></li>                  
+                    <li><a href="{% url "index:contact" %}">Contact</a></li>
+                </ul>
+                <div class=" devis devis_cacher">
+                    <a href="https://wa.me/22890123456?text=Je%20veux%20avoir%20un%20devis"target="_blank" rel="noopener">Demander un devis</a>
+                </div>
+                <i class='bx bx-x navClose-btn'></i>
+            </div>
+            <div class="devis devis_ouvert">
+                    <a href="https://wa.me/22890123456?text=Je%20veux%20avoir%20un%20devis"target="_blank" rel="noopener">Demander un devis</a>
+            </div>
+            <i class='bx bx-menu navOpen-btn'></i>
+        </nav>
+</header>

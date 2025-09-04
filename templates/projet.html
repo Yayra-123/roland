@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}projet{% endblock title %}
+{% block stylesheet %}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <link rel="stylesheet" href="{% static "/css/projet.css" %}">
+{% endblock stylesheet %}
+
+{% block header %}
+{% include "partials/header.html" %}
+{% endblock header %}
+
+{% block body %}
+      <div class="splide">
+        <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide"><img src="{% static 'img/bathroom1.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/bathroom3.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/bathroom4.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/bathroom5.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/bathroom7.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/bedroom.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine1.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine2.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine3.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine5.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine6.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine7.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/cuisine8.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home1.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home2.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home3.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home4.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home5.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home6.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home8.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home9.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/home10.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon1.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon2.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon3.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon4.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon5.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon6.jpg' %}" alt=""></li>
+              <li class="splide__slide"><img src="{% static 'img/salon7.jpg' %}" alt=""></li>
+            </ul>
+        </div>
+  </div>
+{% endblock body %}
+{% block footer %}
+{% include "partials/footer.html" %}
+{% endblock footer %}
+{% block script %}
+    <!-- Splide JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  <script src="{% static "/js/projet.js" %}"></script>
+{% endblock script %}
+

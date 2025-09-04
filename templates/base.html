@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}" type="image/x-icon">
+    <title>ROLAND|{% block title %}{% endblock title %}</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Splide CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    {% block stylesheet %}{% endblock stylesheet %}
+</head>
+<body>
+    {% block header %}{% endblock header %}
+    {% block body %}{% endblock body %}
+    <footer>
+        {% block footer %}{% endblock footer %}
+    </footer>
+    {% block script %}{% endblock script %}
+</body>
+</html>

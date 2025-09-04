@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}contact{% endblock title %}
+{% block stylesheet %}
+  <link rel="stylesheet" href="{% static "css/contact.css" %}">
+{% endblock stylesheet %}
+
+{% block body %}
+  <header>
+    <h1>Contactez-nous</h1>
+    <p>Nous serons ravis d’échanger avec vous et de répondre à vos besoins.</p>
+  </header>
+
+  <main class="contact-container">
+    <section class="contact-form">
+      <h2>Envoyez-nous un message</h2>
+      <form action="{% url "index:contact" %}" method="post">
+        <label for="name">Nom complet</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+
+        <label for="subject">Sujet</label>
+        <input type="text" id="subject" name="subject" placeholder="Sujet du message" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li>{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    <section class="contact-info">
+      <h2>Nos coordonnées</h2>
+      <p><strong>Adresse :</strong> 123 Rue de l’Architecture, Lomé, Togo</p>
+      <p><strong>Téléphone :</strong> +228 70 13 23</p>
+      <p><strong>Email :</strong> yayrakpomblekou9@gmail.com</p>
+      <p><strong>Horaires :</strong> Lundi - Vendredi, 8h à 18h</p>
+    </section>
+  </main>
+{% endblock body %}
+{% block footer %}
+{% include "partials/footer.html" %}
+{% endblock footer %}
+{% block script %}
+<script src="{% static "js/contact.js" %}"></script>
+{% endblock script %}
+
+
+

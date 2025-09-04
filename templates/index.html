@@ -1,0 +1,247 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}accueil{% endblock title %}
+<!-- Splide CSS -->
+{% block stylesheet %}
+    <link rel="stylesheet" href="{% static "css/index.css" %}">
+{% endblock stylesheet %}
+
+{% block header %}
+{% include "partials/header.html" %}
+{% endblock header %}
+
+
+{% block body %}
+    <main>
+        <section class="home flex">
+            <div class="slide flex">
+                <div class="text_dessous">
+                    <h1>Ingenieur -AGBOGAN ROLAND </h3>
+                    <h4>Un seul objectif : faire de votre projet une réussite totale.</h4>
+                </div>
+                <video class="video-bg" autoplay loop muted playsinline>
+                    <source src="{% static "/video/videobg.mp4" %}" type="video/mp4">
+                    Ton navigateur ne supporte pas la vidéo HTML5.
+                </video>
+            </div>
+            
+            <div class="black_fade"></div>
+            
+        </section>
+        <section class="section2">
+            <div class="block1 flex">
+                    <div class="img_container flex">
+                        <img src="{% static "/img/home6.jpg" %}" alt="chambre a coucher" class="image image1">
+                        <img src="{% static "/img/bathroom1.jpg" %}" alt="salle de bain" class="image image2">
+                        <img src="{% static "/img/cuisine3.jpg" %}" alt="cuisine" class="image image3">
+                        <img src="{% static "/img/home10.jpg" %}" alt="cuisine" class="image image4">
+                        <img src="{% static "/img/salon4.jpg" %}" alt="cuisine" class="image image4">
+                        <img src="{% static "/img/home3.jpg" %}" alt="cuisine" class="image image5">
+                        <div class="carousel_dots"></div>
+                    </div> 
+                    
+                <section class="section habitat grid">
+                <div class="container">
+                    
+                    <h2 class="section_title"><span class="aper"><span class="ap">Nos</span> Habitations</span></h2>
+                    <span class="section_subtitle">
+                        Nous concevons et construisons des habitations contemporaines alliant esthétique, confort et qualité durable.
+                    </span>
+
+                    <div class="services_container grid">
+                    
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-bed services_icon'></i>
+                        <h3 class="services_title">Chambre à coucher</h3>
+                        </div>
+                        <p class="services_description">
+                        Un espace intime pensé pour le repos, alliant confort, lumière douce et élégance moderne.
+                        </p>
+                    </div>
+
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-bath services_icon'></i>
+                        <h3 class="services_title">Salle de bain</h3>
+                        </div>
+                        <p class="services_description">
+                        Design épuré et matériaux nobles pour transformer votre routine en véritable moment de bien-être.
+                        </p>
+                    </div>
+
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-restaurant services_icon'></i>
+                        <h3 class="services_title">Cuisine</h3>
+                        </div>
+                        <p class="services_description">
+                        Fonctionnelle et conviviale, chaque cuisine est conçue comme le cœur vivant de la maison.
+                        </p>
+                    </div>
+
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-leaf services_icon'></i>
+                        <h3 class="services_title">Cour</h3>
+                        </div>
+                        <p class="services_description">
+                        Un havre de paix extérieur, aménagé avec soin pour profiter de la nature en toute sérénité.
+                        </p>
+                    </div>
+
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-tv services_icon'></i>
+                        <h3 class="services_title">Salon</h3>
+                        </div>
+                        <p class="services_description">
+                        Spacieux et lumineux, le salon est pensé pour vos instants de partage et de détente.
+                        </p>
+                    </div>
+
+                    <div class="services_content">
+                        <div>
+                        <i class='bx bx-water services_icon'></i>
+                        <h3 class="services_title">Piscine</h3>
+                        </div>
+                        <p class="services_description">
+                        Une piscine élégante intégrée à votre espace de vie, pour mêler luxe, fraîcheur et plaisir.
+                        </p>
+                    </div>
+
+                    </div>
+                </div>
+                </section>      
+            </div>
+                
+                
+            </div>
+            <h2 class="sous_titre"> <span class="aper"><span class="ap">Un </span>apercu</span></h2>
+            <p class="sous_titre_p">Un aperçu visuel de ce que nous pouvons concevoir et bâtir pour vous.</p>
+
+            <div class="block2 flex">
+                <!-- Slider principal -->
+                <div id="main-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="{% static 'img/bathroom1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom7.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bedroom.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine7.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine8.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home8.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home9.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home10.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon7.jpg' %}" alt=""></li>
+                    </ul>
+                </div>
+                </div>
+
+                <!-- Miniatures -->
+                <div id="thumbnail-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="{% static 'img/bathroom1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bathroom7.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/bedroom.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine7.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/cuisine8.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home8.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home9.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/home10.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon1.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon2.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon3.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon4.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon5.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon6.jpg' %}" alt=""></li>
+                        <li class="splide__slide"><img src="{% static 'img/salon7.jpg' %}" alt=""></li>
+                    </ul>
+                </div>
+                </div>
+
+
+            </div>
+        </section>
+        <section class="services" id="services">
+            <div class="services-header">
+                <h2><span class="aper"><span class="ap">Nos</span> Services</span></h2>
+                <p>Découvrez notre expertise en ingénierie et architecture.</p>
+            </div>
+
+            <div class="services-container">
+                <div class="service-card">
+                    <i class="bx bx-building-house"></i>
+                    <h3>Conception Architecturale</h3>
+                    <p>Plans, maquettes 3D et modélisation BIM pour vos projets modernes et fonctionnels.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="bx bx-building"></i>
+                    <h3>Ingénierie Civile</h3>
+                    <p>Études de structures, fondations et infrastructures robustes et sécurisées.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="bx bx-leaf"></i>
+                    <h3>Énergie & Environnement</h3>
+                    <p>Bâtiments durables et solutions éco-responsables pour réduire l'empreinte carbone.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="bx bx-hard-hat"></i>
+                    <h3>Gestion de Projet</h3>
+                    <p>Suivi de chantier rigoureux, coordination et respect des délais.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock body %}
+
+{% block footer %}
+{% include "partials/footer.html" %}
+{% endblock footer %}
+
+{% block script %}
+    <!-- Splide JS + AutoScroll -->
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.4.2/dist/js/splide-extension-auto-scroll.min.js"></script>    <link rel="stylesheet" href="/front/index.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script type="module" src="{% static "js/index.js" %}"></script>
+{% endblock script %}
+
